@@ -1,1 +1,1 @@
-java -cp bin:lib/*.jar cricket_scoreboard/src/main/Application "$@"
+java -cp bin:lib/*.jar chess/src/main/Application "$@"
